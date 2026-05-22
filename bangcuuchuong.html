@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <script>
+        let tich=0;
+        let i;
+        let j;
+        let sout;
+        i=j=1;
+        sout="<table border='1' width='100%' cellspacing='0' cellpadding='3'>"
+        while (i<=10) {
+            sout = sout + "<tr>";
+            while (j<=10) {
+                tich=i*j;
+                sout = sout + "<td>" + i + "x" + j +" = " + tich + "</td>";
+                j++;
+            }
+            sout = sout + "</tr>";
+            j=1;
+            i++;
+        }
+        sout = sout + "</table>";
+        document.write(sout);
+    </script>
+</body>
+</html>
